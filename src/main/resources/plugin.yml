@@ -1,0 +1,27 @@
+name: SnowWars
+version: 1.0.0
+main: net.yourserver.snowwars.SnowWars
+api-version: "1.20"
+author: you
+
+commands:
+  snowman:
+    description: Add or remove a decorative snowman built from blocks
+    usage: /snowman <add|remove>
+  kits:
+    description: Open the kits menu (crystal pvp, etc.)
+    usage: /kits
+  mediakit:
+    description: Give yourself the media/streamer kit
+    usage: /mediakit
+  gameevent:
+    description: Start or stop a custom server event
+    usage: /gameevent <event> <start|stop>
+    permission: snowwars.event.manage
+  eventjoin:
+    description: Join whatever event is currently running
+    usage: /eventjoin
+
+permissions:
+  snowwars.event.manage:
+    default: op
